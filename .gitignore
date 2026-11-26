@@ -1,0 +1,33 @@
+# Environment & secrets
+.env
+.env.local
+*.key
+
+# Python virtual environments & caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local data & persisted vector stores
+data/uploads/*.pdf
+!data/uploads/.gitkeep
+data/chat_history.json
+vectorstore/*.faiss
+vectorstore/*.pkl
+vectorstore/*.json
+!vectorstore/.gitkeep
+logs/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
